@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud & DevOps Learning Path</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="brand" href="#">Cloud<span>Path</span></a>
+      <span class="tag">My Learning Journey</span>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">LEARN • BUILD • DEPLOY</p>
+      <h1>Start your Cloud & DevOps journey.</h1>
+      <p class="intro">A simple roadmap to learn Linux, Git, Docker, CI/CD and Cloud Computing step by step.</p>
+      <a class="primary-btn" href="#roadmap">Explore roadmap <span>→</span></a>
+    </div>
+    <div class="hero-orb orb-one"></div>
+    <div class="hero-orb orb-two"></div>
+  </header>
+
+  <main>
+    <section class="progress-section">
+      <div>
+        <p class="eyebrow">YOUR PROGRESS</p>
+        <h2>Every expert starts somewhere.</h2>
+        <p class="muted">Mark a topic complete as you learn it. Your progress is saved in this browser.</p>
+      </div>
+      <div class="progress-card">
+        <div class="progress-top"><strong id="progress-count">0 of 5 completed</strong><strong id="progress-percent">0%</strong></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="roadmap-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE ROADMAP</p><h2>Learn in this order</h2></div>
+        <span class="small-note">Beginner friendly · 5 stages</span>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="topic-icon">⌘</div><span class="step">01 / FOUNDATION</span>
+          <h3>Linux</h3><p>Understand the operating system used on many servers. Learn terminal commands, files, folders, permissions and processes.</p>
+          <p class="learn-label">Start with</p><ul><li>Terminal basics</li><li>Files and directories</li><li>Users and permissions</li></ul>
+          <button class="complete-btn" data-topic="linux">Mark as complete</button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon">⑂</div><span class="step">02 / VERSION CONTROL</span>
+          <h3>Git & GitHub</h3><p>Track code changes and collaborate with other developers using repositories and branches.</p>
+          <p class="learn-label">Start with</p><ul><li>init, add, commit</li><li>push, pull, clone</li><li>Branches and merge</li></ul>
+          <button class="complete-btn" data-topic="git">Mark as complete</button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon">▣</div><span class="step">03 / CONTAINERS</span>
+          <h3>Docker</h3><p>Package an application and its dependencies into containers so it can run consistently in different environments.</p>
+          <p class="learn-label">Start with</p><ul><li>Images and containers</li><li>Dockerfile</li><li>Docker Compose</li></ul>
+          <button class="complete-btn" data-topic="docker">Mark as complete</button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon">↻</div><span class="step">04 / AUTOMATION</span>
+          <h3>CI/CD</h3><p>Automate checking, testing and delivering code whenever you update your project.</p>
+          <p class="learn-label">Start with</p><ul><li>Continuous Integration</li><li>Continuous Delivery</li><li>GitHub Actions</li></ul>
+          <button class="complete-btn" data-topic="cicd">Mark as complete</button>
+        </article>
+        <article class="topic-card featured">
+          <div class="topic-icon">☁</div><span class="step">05 / CLOUD</span>
+          <h3>Cloud Computing</h3><p>Learn how to run applications and store data using services provided over the internet.</p>
+          <p class="learn-label">Start with</p><ul><li>Cloud basics: IaaS, PaaS, SaaS</li><li>Compute, storage and networking</li><li>AWS, Azure or Google Cloud</li></ul>
+          <button class="complete-btn" data-topic="cloud">Mark as complete</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice">
+      <div><p class="eyebrow">PRACTICE PROJECT</p><h2>Put your learning into action.</h2><p class="muted">Build a small website, upload it to GitHub, containerize it with Docker, create a CI/CD workflow, and deploy it to a cloud platform.</p></div>
+      <div class="practice-list"><p><span>01</span> Create a simple website</p><p><span>02</span> Push the code to GitHub</p><p><span>03</span> Create a Docker image</p><p><span>04</span> Automate checks with CI/CD</p><p><span>05</span> Deploy it to the cloud</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">Cloud<span>Path</span></a><p>Learn one concept at a time. Keep building.</p></footer>
+</body>
+</html>
